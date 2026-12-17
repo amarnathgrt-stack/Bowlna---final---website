@@ -1,5 +1,6 @@
 # Serve the homepage at the root URL without changing the address bar
-/                 /index.dc.html        200
+# The ! makes this win over the old index.html, so "/" shows the current home page
+/                 /index.dc.html        200!
 
 # Friendly clean URLs → the real .dc.html files
 /menu             /menu.dc.html         301
