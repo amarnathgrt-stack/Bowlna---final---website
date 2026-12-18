@@ -1,0 +1,39 @@
+# Bowlna
+
+> Bowlna is a fast-casual modern Indian bowl counter at Microsoft Commons in Redmond, WA. Guests build a bowl (protein, base, gravy, warm side, toppings) or pick one of six signature bowls named after Indian cities. Open Monday to Friday, 11 AM to 2 PM. Microsoft Commons is on Microsoft's campus and is open to Microsoft employees and their guests, not the general public. Closed weekends and public holidays.
+
+## Visit
+- Location: Microsoft Commons, Submixer building, 1st floor, Microsoft Campus, Redmond, WA 98052
+- Hours: Monday to Friday, 11:00 AM to 2:00 PM (closed weekends and public holidays)
+- Ordering: in person at the counter. No online ordering or delivery.
+- Contact: Bowlna@knseattle.com
+- Partnerships: partners@bowlna.com
+
+## Signature bowls (prices in USD)
+- Kolkata Veg Bowl ($10.99, mild, vegan): chana masala, korma, avial, chilli mango, toasted coconut, curry leaf, tamarind
+- Amritsar Veg Bowl ($12.99, medium, vegetarian): paneer, tikka masala, rajma, roasted corn, mint cheese, lemon, coriander
+- Delhi Chicken Bowl ($12.99, medium): tandoori chicken, tikka masala, roasted corn, kachumber, pickled onion, fried shallots, mint chutney
+- Bombay Street Chicken Bowl ($12.99, medium): tandoori chicken, hariyali masala, potato shaak, purple cabbage, pickled onion, bhujiya, mint cheese, tamarind, lemon
+- Hyderabad Lamb Bowl ($14.49, medium-hot): braised lamb, rogan josh, potato shaak, kachumber, pickled onion, fried shallots, coriander, mint chutney, tamarind
+- Madras Chicken Bowl ($12.99, hot): turmeric chicken, molagu gravy, avial, chilli mango, toasted coconut, curry leaf, beet raita
+
+## Build your own bowl
+1. Protein (sets the price, from $11.99): chana masala, paneer, tandoori chicken, turmeric chicken, braised lamb
+2. Base: basmati rice, brown rice, supergreens
+3. Gravy: korma, tikka, hariyali masala, rogan josh, molagu gravy, daal tadka
+4. Warm side: avial, rajma, street-style roasted corn, potato shaak
+5. Toppings (as many as you like): kachumber, chilli mango, pickled onion, purple cabbage, avocado (+$0.99), lemon, mint cheese, toasted coconut, curry leaf, bhujiya, fried shallots, coriander, beet raita, tamarind drizzle, mint chutney
+
+## Drinks and add-ons
+- Mango lassi $4.99
+- Extra sauce $0.49, avocado half $0.99, additional protein from $2.49
+
+## Dietary
+Bowls can be made vegan, vegetarian, gluten-friendly or dairy-free on request. Ask the team about allergens. Menu rotates seasonally.
+
+## Pages
+- [Menu](https://bowlna.com/menu.dc)
+- [Visit and contact](https://bowlna.com/contact.dc)
+- [Our story](https://bowlna.com/story.dc)
+- [Partner with us](https://bowlna.com/franchise.dc)
+- [Breakfast survey and feedback forms](https://bowlna.com/contact.dc#survey)
